@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is Abdelilah Razik, I am 23 years old, and I am a full stack developer passionate about creating innovative web applications. On the front-end, I master React.js, Tailwind CSS, Material-UI, and a variety of complementary libraries for React, allowing me to design modern and responsive user interfaces. On the back-end, I use Node.js and Express to develop robust and scalable APIs. With experience gained through personal projects and freelance assignments, I am motivated to take on new technical challenges and contribute to dynamic teams
+My name is Abdelilah Razik, I am 24 years old, and I am a full stack developer passionate about creating innovative web applications. On the front-end, I master React.js, Tailwind CSS, Material-UI, and a variety of complementary libraries for React, allowing me to design modern and responsive user interfaces. On the back-end, I use Node.js and Express to develop robust and scalable APIs. With experience gained through personal projects and freelance assignments, I am motivated to take on new technical challenges and contribute to dynamic teams
 
 
 ## 🌐 Socials:
